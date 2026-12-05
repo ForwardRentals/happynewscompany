@@ -1,4 +1,4 @@
-title: "Meet the Vampire Camel: Century-Old Museum Fossils Reveal a New 10-Foot Species
+title: Meet the Vampire Camel: Century-Old Museum Fossils Reveal a New 10-Foot Species
 dek: Bones collected a hundred years ago and long filed under the wrong name turn out to be a fanged, giraffe-sized camel that roamed the Great Plains.
 priority: 5
 date: 2026-12-02
